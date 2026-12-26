@@ -1,0 +1,11 @@
+[
+  {
+    "repository": "crdroidandroid/android_device_google_spacecraft",
+    "target_path": "device/google/spacecraft"
+  },
+  {
+    "repository": "crdroidandroid/proprietary_vendor_google_kodiak",
+    "target_path": "vendor/google/kodiak",
+    "remote":"crdroid-gitlab"
+  }
+]
